@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Hip Hop Cafe"
+version = "1.0.0"
+id = "artifacts/hiphop-cafe"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18662
+
+[services.development]
+run = "pnpm --filter @workspace/hiphop-cafe run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/hiphop-cafe", "run", "build" ]
+publicDir = "artifacts/hiphop-cafe/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18662"
+BASE_PATH = "/"

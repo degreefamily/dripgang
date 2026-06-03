@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "mHzM5ugUj_qyX_I0AapPf"
+uri = "file://src/assets/images/hero.png"
+type = "image"
+title = "neon green coffee on street"
+
+[[generated]]
+id = "-M8wVruM4mCRZPm_yNwG5"
+uri = "file://src/assets/images/bag.png"
+type = "image"
+title = "matte black coffee bag"
+
+[[generated]]
+id = "XvvxVfiQKGL75mzI5cPB2"
+uri = "file://src/assets/images/cup.png"
+type = "image"
+title = "black disposable coffee cup"
+
+[[generated]]
+id = "5S14uB-zGxy_69AR8DVeC"
+uri = "file://src/assets/images/coldbrew.png"
+type = "image"
+title = "black cold brew can"
+
+[[generated]]
+id = "D9BOnp9szElxe0F5kG0QA"
+uri = "file://src/assets/images/vibe.png"
+type = "image"
+title = "dj desk and espresso machine"
